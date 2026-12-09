@@ -1,6 +1,6 @@
 # VECTRA-PH: Vision Edge Control for Traffic Routing & Actuation (Philippine Localized)
 
-**Project Status:** `ACTIVE / IN DEVELOPMENT` — **Phase 1A (Baseline Model) ** | Next: *Phase 1B (Model Refinement) & Phase 2 (Embedded Signal Controller)*
+**Project Status:** `ACTIVE / IN DEVELOPMENT` — **Phase 1A (Baseline Model) ** | Next: Phase 1B (Fine Tuning & Optimization) & Phase 2 (Embedded Signal Controller)
 
 An end-to-end **Edge AI Adaptive Traffic Control** prototype. Fine-tuned `YOLOv8n` on localized Philippine road open-source traffic footage datasets to detect endemic vehicles (jeepneys, tricycle, motorcyle) in real time and output lane congestion states (`NORMAL` vs. `HEAVY`) to drive an embedded microcontroller traffic light system.
 
@@ -8,7 +8,7 @@ An end-to-end **Edge AI Adaptive Traffic Control** prototype. Fine-tuned `YOLOv8
 
 ## Development Roadmap
 * **Phase 1A (Completed):** Baseline Edge Vision Node (`vectra_ph_yolov8n.pt`, `68.3% mAP50`, `2.3 ms` inference) with `ROI_BOX` lane counting.
-* **Phase 1B (In Progress):** Dataset balancing (rear-view traditional/modern jeepneys) & training optimization.
+* **Phase 1B (In Progress):** Dataset balancing (rear-view traditional/modern jeepneys/E-trike/E-bike), model fine tuning & optimization.
 * **Phase 2 (Planned):** Embedded Signal Controller (`ESP32` / `Arduino`) non-blocking Finite State Machine.
 * **Phase 3 (Planned):** Industrial `UART` / `RS485` serial telemetry link.
 * **Phase 4 (Planned):** Outdoor IP65/IP66 pole-mounted enclosure (`Onshape` + `PETG`).
