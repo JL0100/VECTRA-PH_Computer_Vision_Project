@@ -13,7 +13,7 @@ An end-to-end **Edge AI Adaptive Traffic Control** prototype. Fine-tuned `YOLOv8
 * **Phase 3 (Planned):** Industrial `UART` / `RS485` serial telemetry link.
 * **Phase 4 (Planned):** Outdoor IP65/IP66 pole-mounted enclosure (`Onshape` + `PETG`).
 
-## Phase 1A Benchmark ('models/vectra_phZ_yolov8n.pt')
+## Phase 1A Benchmark ('models/vectra_ph_yolov8n.pt')
 
 * **Base Architecture:** YOLOv8 Nano (`73 layers`, `3.13M parameters`, `8.6 GFLOPs`, `6.5 MB` stripped weights)
 * **Dataset:** *Smart Traffic Management PH* (`6,613` images across 8 classes: `Bus`, `Car`, `E-bike`, `Jeepney`, `Motorcycle`, `Tricycle`, `Truck`, `Van`)
